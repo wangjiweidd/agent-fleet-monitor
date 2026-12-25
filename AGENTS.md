@@ -1,5 +1,7 @@
 # Agent Fleet Monitor 开发规则
 
+发布到 GitHub 公开仓库前，阅读并遵循 [发布与推送说明](docs/publishing.md)：什么进仓库、什么永不进、推送前隐私扫描、Mac 原始工程与仓库的同步流程。
+
 修改额度读取、登录来源、刷新逻辑或打包流程前，阅读并遵循 [稳定性规则](docs/reliability-rules.md)。
 
 - Claude 额度读取仍停用；经用户授权，本机 cld 任务读取使用原生会话注册表和有限的工作摘录。额度若未来恢复，只使用 Claude App 会话，不得读取 CLI 登录或改写任何客户端凭据。
