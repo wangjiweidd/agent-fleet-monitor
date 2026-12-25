@@ -2,7 +2,7 @@
 
 macOS 菜单栏工具，集中查看七个 Agent 的额度，以及本机任务、Gemini 和 Antigravity 桌面 Agent 会话。界面跟随系统浅色／深色；首页额度优先、任务默认收起。
 
-<!-- 发布前补一张浮层截图：docs/screenshot.png -->
+![Agent Fleet Monitor 额度浮层](docs/screenshot.png)
 
 ## 启动与使用
 
@@ -64,7 +64,7 @@ WorkBuddy 卡片内常驻**每日积分领取按钮**，直接显示可领取、
 
 ## 开发与文档
 
-项目中的Swift编译缓存可按需清理，当前安装App使用自己的资源。界面检查默认使用临时截图目录，明确需要保存时传入`--output`；回滚App最多保留最近三份，旧记录压缩归档。2026-12-06体积清理及恢复方法见 [开发产物清理](docs/storage-cleanup-20261206.md)。
+项目中的Swift编译缓存可按需清理，当前安装App使用自己的资源。界面检查默认使用临时截图目录，明确需要保存时传入`--output`；回滚App最多保留最近三份，旧记录压缩归档。
 
 - [文档索引](docs/README.md)：现行规则、接入说明与历史归档。
 - [本地验证](docs/validation.md)：无需 Xcode 的离线检查、真实查询与验收边界。
