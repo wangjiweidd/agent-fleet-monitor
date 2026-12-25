@@ -1,0 +1,12 @@
+.build/
+dist/
+archives/
+*.zip
+*.app
+.DS_Store
+__pycache__/
+*.pyc
+design/reviews/
+design/previews/
+design/history/
+design/proposals/

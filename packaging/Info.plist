@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>fleet-monitor</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.agentfleetmonitor.menubar</string>
+	<key>CFBundleName</key>
+	<string>AgentFleetMonitor</string>
+	<key>CFBundleDisplayName</key>
+	<string>AgentFleetMonitor</string>
+	<key>CFBundleVersion</key>
+	<string>39</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.2</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>点击 CLI 任务时，定位并切换到它原有的终端窗口和标签页。</string>
+	<key>CFBundleIconFile</key>
+	<string>AgentFleet</string>
+</dict>
+</plist>

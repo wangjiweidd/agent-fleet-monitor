@@ -1,0 +1,14 @@
+{
+  "rate_limit": {
+    "primary_window": {
+      "limit_window_seconds": 18000,
+      "used_percent": 32,
+      "reset_at": 1759271400
+    },
+    "secondary_window": {
+      "limit_window_seconds": 604800,
+      "used_percent": 61,
+      "reset_at": 1759876200
+    }
+  }
+}
