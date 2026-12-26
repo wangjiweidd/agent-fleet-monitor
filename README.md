@@ -1,15 +1,21 @@
 # Agent Fleet Monitor
 
-macOS 菜单栏工具，集中查看七个 Agent 的额度，以及本机任务、Gemini 和 Antigravity 桌面 Agent 会话。界面跟随系统浅色／深色；首页额度优先、任务默认收起。
+同时在用好几个 AI Agent，最烦的是额度散在各家 App 里，挨个点开看还剩多少、什么时候重置。
+
+Agent Fleet Monitor 是个 macOS 菜单栏小工具，把七个 Agent 的额度收进一个浮层：Codex、Gemini、Antigravity、Grok Bot、Muse、WorkBuddy、千问办公。5 小时和周额度、重置时间一眼看完，低额度橙色、用尽红色。顺带看本机各 Agent 任务跑到哪了、哪些在等你确认。
+
+只读本机各客户端已有的登录状态，不收集、不上传任何数据，token 只驻留内存。
 
 ![Agent Fleet Monitor 额度浮层](docs/screenshot.png)
 
-## 启动与使用
+## 安装
 
-需要 macOS 14+ 和 Swift 工具链，无需安装完整版 Xcode。
+下载 Release 里的 ZIP，解压把 AgentFleetMonitor.app 拖进「应用程序」。首次启动右键点「打开」（临时签名，没做公证）。需要 macOS 14+。
+
+从源码构建（需要 Swift 工具链，无需完整版 Xcode）：
 
 ```bash
-git clone <仓库地址>
+git clone https://github.com/wangjiweidd/agent-fleet-monitor.git
 cd agent-fleet-monitor
 bash packaging/preview.sh
 open -n .build/preview/AgentFleetMonitor.app
